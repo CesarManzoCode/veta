@@ -4,6 +4,14 @@ Motor SQL analítico columnar escrito desde cero en Rust: partes inmutables orde
 
 Lo que el proyecto no demuestra está en [LIMITATIONS.md](LIMITATIONS.md).
 
+<p align="center"><img src=".github/media/veta-plan.webp" alt="EXPLAIN ANALYZE de una consulta de veta, filas estimadas contra reales: el scan esperaba la tabla entera y el índice disperso se saltó los gránulos fuera del rango de la clave." width="70%"></p>
+
+<sub>Un plan con filas estimadas contra reales, de la demo de <code>veta sql --explain-analyze</code> · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/veta">portafolio</a>.</sub>
+
+<p align="center"><img src=".github/media/veta-flujo.webp" alt="De la carga a la ejecución: veta load, partes con un archivo por columna, fusión, optimizador y ejecución vectorizada." width="100%"></p>
+
+<sub>De la carga a la ejecución, como lo documenta este repositorio · Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/veta">portafolio</a>.</sub>
+
 ## Estado
 
 | Fase | Contenido | Estado |
